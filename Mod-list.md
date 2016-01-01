@@ -2,7 +2,7 @@
 
 * 核心以及API
   1. CodeChickenCore Version 0.9.0.9
-  `鸡骨头核心，支持NEI以及一些小模组`
+  鸡骨头核心，支持NEI以及一些小模组
 
 * 工具类
   1. NotEnoughItems Version 1.6.1.9
