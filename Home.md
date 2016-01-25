@@ -1,6 +1,7 @@
   Welcome to the Minecraft-Classic-164-Modpack wiki!
   This modpack (will) collecte some classic mods, that from a past time, MC1640.
   Hope it can reproduce the brilliant of the past.
+ 
   欢迎来到整合包wiki。
   致力于在海纳百川与宁缺毋滥中找到一个合适的平衡点
   如果闲的够慌，欢迎来参与构建整合包。
