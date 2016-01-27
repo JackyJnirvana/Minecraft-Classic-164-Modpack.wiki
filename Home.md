@@ -1,6 +1,10 @@
   Welcome to the Minecraft-Classic-164-Modpack wiki!
-  This modpack (will) collecte some classic mods, that from a past time, MC1640.
+  This modpack (will) collecte some classic mods, that from a past time, MC1.6.4.
   Hope it can reproduce the brilliant of the past.
+
+  The tested versions of the modpack that is (fairly) stable is held at `master ` branch. They are OK to play.
+
+  The untested versions,which may contain suspicious things,are put at branches that begins with 'deve'. They may result in time waste,headaches,crashes,software failures,hardware damages,overheating,fire,explosion or poor signal of cellphones.However,downloading and testing the development versions are welcomed,and,if you found a bug or just want to give us some pieces of advice,just open an issue!
  
   欢迎来到整合包wiki。
   致力于在海纳百川与宁缺毋滥中找到一个合适的平衡点
